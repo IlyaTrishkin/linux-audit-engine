@@ -8,15 +8,15 @@
 
 ## 📚 Содержание
 
-- [Основной скрипт аудита](https://github.com/IlyaTrihkin/security-tools#1--основной-скрипт-аудита-auditpy)
-- [Установка и использование](https://github.com/IlyaTrihkin/security-tools#-установка-и-использование)
-- [Параметры командной строки](https://github.com/IlyaTrihkin/security-tools#%EF%B8%8F-параметры-командной-строки)
-- [Примеры использования](https://github.com/IlyaTrihkin/security-tools#-примеры-использования)
-- [Запуск через Docker](https://github.com/IlyaTrihkin/security-tools#-запуск-через-docker)
+- [Основной скрипт аудита](#1--основной-скрипт-аудита-auditpy)
+- [Установка и использование](#-установка-и-использование)
+- [Параметры командной строки](#%EF%B8%8F-параметры-командной-строки)
+- [Примеры использования](#-примеры-использования)
+- [Запуск через Docker](#-запуск-через-docker)
 - [Формат отчёта](#-формат-отчёта)
-- [Структура проекта](https://github.com/IlyaTrihkin/security-tools#-структура-проекта)
-- [Планы по развитию](https://github.com/IlyaTrihkin/security-tools#-планы-по-развитию)
-- [Автор](https://github.com/IlyaTrihkin/security-tools#-автор)
+- [Структура проекта](#-структура-проекта)
+- [Планы по развитию](#-планы-по-развитию)
+- [Автор](#-автор)
 
 ---
 
@@ -47,8 +47,8 @@
 ### Клонирование репозитория
 
 ```bash
-git clone https://github.com/IlyaTrihkin/security-tools.git
-cd security-tools
+git clone https://github.com/IlyaTrishkin/linux-audit-engine.git
+cd linux-audit-engine
 ```
 
 ### Установка зависимостей
@@ -261,7 +261,7 @@ linux-audit-engine/
 Илья Тришкин — специалист по информационной безопасности.
 
 #### GitHub: 
-https://github.com/IlyaTrihkin
+https://github.com/IlyaTrishkin
 
 #### TenChat: 
 https://tenchat.ru/ilya_trishkin
